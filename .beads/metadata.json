@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_auggie",
+  "project_id": "a87513c6-5bde-4d8e-b9dd-8716e6c003d7"
+}
